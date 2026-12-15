@@ -1,0 +1,16 @@
+{
+  "name": "polyprite",
+  "displayName": "Aseprite Model Maker 3D",
+  "description": "Low-poly 3D models as an Aseprite document: File > New 3D Model, one 3D window to model and paint in, paint with Aseprite tools.",
+  "version": "1.4.5",
+  "license": "MIT",
+  "categories": ["Scripts"],
+  "contributes": {
+    "scripts": [
+      { "path": "./plugin.lua" }
+    ],
+    "keys": [
+      { "id": "polyprite-keys", "path": "./polyprite.aseprite-keys" }
+    ]
+  }
+}
